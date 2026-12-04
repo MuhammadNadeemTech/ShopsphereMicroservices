@@ -1,0 +1,12 @@
+<!-- OPTIONAL backup: copy this file to C:\Users\<you>\.m2\settings.xml
+     (only needed if the pom.xml repositories are not enough on your network) -->
+<settings>
+    <mirrors>
+        <mirror>
+            <id>google-maven-central</id>
+            <name>Google Maven Central mirror</name>
+            <url>https://maven-central.storage-download.googleapis.com/maven2/</url>
+            <mirrorOf>*</mirrorOf>
+        </mirror>
+    </mirrors>
+</settings>

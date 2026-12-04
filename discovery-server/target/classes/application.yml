@@ -1,0 +1,13 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: discovery-server
+
+eureka:
+  client:
+    # This app IS the registry, so it should not register itself
+    # or download the registry from anywhere.
+    register-with-eureka: false
+    fetch-registry: false
