@@ -2,7 +2,7 @@
 
 ShopSphere is a mini e-commerce backend to learn how **microservices**, **service discovery (Eureka)** and an **API Gateway** work together.
 
-Tech: Java 17, Spring Boot 3.3.4, Spring Cloud 2023.0.3, Maven.
+Tech: Java, Spring Boot, Spring Cloud, Maven.
 
 Architecture style: **microservices**, and inside each business service the code follows the **MVC pattern** (Model - View - Controller) with extra Service and Repository layers.
 
